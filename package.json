@@ -1,0 +1,36 @@
+{
+  "name": "defender-game",
+  "version": "1.0.0",
+  "description": "\"Browser based game\"",
+  "keywords": [
+    "game"
+  ],
+  "homepage": "https://github.com/vsa-neto/npm-game#readme",
+  "bugs": {
+    "url": "https://github.com/vsa-neto/npm-game/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vsa-neto/npm-game.git"
+  },
+  "license": "ISC",
+  "author": "vs",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "build": "babel src -d dist",
+    "lint": "eslint . --fix",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "devDependencies": {
+    "@babel/cli": "^7.28.3",
+    "@babel/core": "^7.28.5",
+    "@babel/eslint-parser": "^7.28.5",
+    "@babel/preset-env": "^7.28.5",
+    "eslint": "^8.57.1",
+    "eslint-config-airbnb-base": "^15.0.0"
+  },
+  "dependencies": {
+    "core-js": "^3.47.0"
+  }
+}
